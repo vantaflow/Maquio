@@ -41,5 +41,7 @@
   "homepage": "https://github.com/vantaflow/Maquio#readme",
   "bugs": {
     "url": "https://github.com/vantaflow/Maquio/issues"
-  }
+  },
+  "version": "1.0.0",
+  "license": "MIT"
 }
