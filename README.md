@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://github.com/vantaflow/Maquio/actions/workflows/ci.yml"><img src="https://github.com/vantaflow/Maquio/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/vantaflow/Maquio/releases/latest"><img src="https://img.shields.io/github/v/release/khalilbenaz/Maquio?display_name=tag&sort=semver" alt="Dernière release"></a>
+  <a href="https://github.com/vantaflow/Maquio/releases/latest"><img src="https://img.shields.io/github/v/release/vantaflow/Maquio?display_name=tag&sort=semver" alt="Dernière release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-FF5A36" alt="Licence MIT"></a>
 </p>
 
@@ -508,4 +508,4 @@ précédente version de ce document, vérifié avec le vrai SDK Dart via
 
 ## Licence
 
-Distribué sous licence [MIT](LICENSE) © 2026 Vanta Flow.
+Distribué sous licence [MIT](LICENSE) © 2026 vantaflow.
